@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚜️ Project Miguel AI Assistant ⚜️</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0a0a0a;
+      color: #00ffc3;
+      font-family: monospace;
+      text-align: center;
+    }
+    .logo {
+      margin-top: 50px;
+    }
+    .toggle {
+      margin: 20px;
+    }
+    .status {
+      margin-top: 15px;
+      font-size: 1.2em;
+      color: #00ffa0;
+    }
+    button {
+      background-color: #111;
+      color: #00ffc3;
+      border: 1px solid #00ffc3;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #00ffc3;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <img src="logo.png" width="180" alt="Miguel AI Logo">
+  </div>
+  <h2>⚜️ Pinag-isang Miguel Secure Dashboard ⚜️</h2>
+
+  <div class="toggle">
+    <button id="toggleBtn">🔄 Offline Mode</button>
+  </div>
+
+  <div class="status" id="status">📡 System idle...</div>
+
+  <script>
+    let online = false;
+    const btn = document.getElementById('toggleBtn');
+    const status = document.getElementById('status');
+
+    btn.addEventListener('click', () => {
+      online = !online;
+      btn.textContent = online ? "🌐 Online Mode" : "🔄 Offline Mode";
+      status.textContent = online
+        ? "✅ Connected to Miguel AI Core."
+        : "📴 Offline mode activated.";
+    });
+  </script>
+</body>
+</html>
