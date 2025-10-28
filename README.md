@@ -1,2 +1,2 @@
-# miguelai_offline_apk
+# miguelai-offline-apk
 "Offline Miguel AI Chat App (Android WebView version)"
